@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Echo Shift</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>ECHO <span>SHIFT</span></h1>
+      <div class="tools">
+        <button id="menuBtn">Levels (Esc)</button>
+        <button id="soundBtn">Sound: on</button>
+      </div>
+    </header>
+    <div class="info">
+      <strong id="levelName"></strong>
+      <span id="echoCount"></span>
+      <span id="parText"></span>
+    </div>
+    <div class="clock"><div id="clockFill"></div><span id="clockText"></span></div>
+    <div class="stage">
+      <canvas id="board" aria-label="Game board"></canvas>
+      <div id="overlay" class="hidden"><div class="panel" id="panel"></div></div>
+    </div>
+    <p id="hint"></p>
+    <div class="controls">
+      <div class="pad">
+        <button data-act="U" class="up" aria-label="Up">▲</button>
+        <button data-act="L" class="left" aria-label="Left">◀</button>
+        <button data-act="W" class="wait" aria-label="Wait">●</button>
+        <button data-act="R" class="right" aria-label="Right">▶</button>
+        <button data-act="D" class="down" aria-label="Down">▼</button>
+      </div>
+      <div class="actions">
+        <button data-act="rewind" class="primary">⟲ Rewind (R)</button>
+        <button data-act="undo">Undo step (Z)</button>
+        <button data-act="drop">Delete last echo (X)</button>
+        <button data-act="reset">Restart level (C)</button>
+      </div>
+    </div>
+    <p class="keys">Move: arrows / WASD · Wait: Space</p>
+  </main>
+  <script src="engine.js"></script>
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

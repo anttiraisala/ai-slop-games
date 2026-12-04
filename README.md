@@ -143,3 +143,13 @@ cd ~/ai-slop-games/games/202610221843-upside-down-roadster
 npx --yes kill-port 8080
 npx http-server . -p 8080 -c-1 -o
 ```
+
+### Echo Shift
+Rewind the clock and team up with echoes of your past walks to solve 10 time-loop puzzle levels.
+
+```
+git -C ~/ai-slop-games pull   # optional: get the latest games
+cd ~/ai-slop-games/games/202612042323-echo-shift
+npx --yes kill-port 8080
+npx http-server . -p 8080 -c-1 -o
+```

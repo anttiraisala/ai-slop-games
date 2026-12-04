@@ -5,7 +5,7 @@
   'use strict';
   const LEVELS = [
     { name: 'Clock In', turns: 20, echoes: 0, par: 0,
-      hint: 'Walk to the green exit. Every step costs one turn. The memory chip is a bonus.',
+      hint: 'Walk to the cyan exit. Every step costs one turn. The memory chip is a bonus.',
       map: ['#########',
             '#@..#..E#',
             '#.#.#.#.#',
