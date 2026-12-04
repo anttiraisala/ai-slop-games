@@ -7,3 +7,4 @@ patrol drones and reach the exit.
 
 ## Log
 - Idea and name decided. Next: game engine and levels.
+- Core rules (`engine.js`) and 10 levels done; every level checked with a throwaway search script. Next: graphics, sound and interface.
